@@ -37,5 +37,5 @@ desenvolve-se os requisitos de sistema que devem atender as condições de usuá
 ### Validação: 
 A cobertura do sistema é validada, ou seja, o atendimento de todos os requisitos de usuário pelo sistema proposto. E, é similar o aceite das partes interessadas sobre os requisitos desenvolvidos. 
 
-### Gerenciamento: 
+#### Gerenciamento: 
 Esse processo envolve atividades que ajudam a equipe a identificar, controlar e rastrear requisitos e gerenciar mudanças de requisitos em qualquer momento ao longo do ciclo de vida do software. Dessa forma, a gerência de requisitos possui as seguintes atividades: controle de mudanças, controle de versão, acompanhamento do estado dos requisitos e rastreamento de requisitos.
