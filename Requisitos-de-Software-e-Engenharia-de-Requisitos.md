@@ -6,13 +6,13 @@ _**Os Requisitos Funcionais**_ indicam as funcionalidades e informações que o 
 
 _**Os Requisitos Não Funcionais**_ é um pré-requisito essencial para o desenvolvimento de sistemas, nele descreve como as funcionalidades serão entregues ao usuário, ademais, é critérios que qualificam os Requisitos Funcionais. Os Requisitos Não Funcionais focam em como será feito, diferente dos Requisitos Funcionais, que focam no que vai ser feito. Os Requisitos Não Funcionais são divididos em 3 tipos. São eles: Requisitos de Produto Final, Requisitos Organizacional e Requisitos Externo.
 
-### Requisitos de Produto Final:
+### Requisitos de Produto Final
 Este tipo está relacionado com a confiabilidade, velocidade de execução, latência, segurança, taxa de erros e etc. 
 
-### Requisitos Organizacional:
+### Requisitos Organizacional
 Os requisitos organizacionais são relacionados com os procedimentos organizacionais, é desenvolvido de acordo com a política da empresa. Ex: Infraestrutura, conexão, linguagem de programação, além de outros procedimentos.
 
-### Requisitos Externos:
+### Requisitos Externos
 Os requisitos externos são responsáveis por fatores externo relacionado ao software, como por ex: legislação, políticas de proteção de dados e etc.
 
 ## Engenharia de Requisitos
