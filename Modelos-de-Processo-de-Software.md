@@ -22,11 +22,13 @@ O objetivo principal deste sistema é que as diferentes fases de desenvolvimento
 
 __Modelo de Prototipação:__ é um processo importante no desenvolvimento de software, pois, além de servir como um primeiro rascunho de um produto ou serviço tem como objetivo amadurecer ideias e engajar pessoas no processo de criação. Com a prototipação, os envolvidos em um projeto verificam as funcionalidades de um software de maneira simplificada e conferem se todos os recursos estão atendendo os requisitos estabelecidos. Além do baixo custo, a prototipação no desenvolvimento de software tem como característica reduzir os riscos e permitir que todas as validações sejam feitas antes da implementação.
 
-Tipos de Protótipos: Um protótipo pode ser desde um desenho na folha de papel, até algo elaborado em software especializado, e mais parecido com a solução final.
+Um protótipo pode ser desde um desenho na folha de papel, até algo elaborado em software especializado, e mais parecido com a solução final.
 
-- Protótipos de baixa Fidelidade: Este tipo de protótipo também é conhecido como rascunho, wireframe e sketche. Como o material utilizado para elaborar este protótipo é simples, consequentemente, o custo dessa solução é baixo.
-- Protótipos de Média Fidelidade: Este tipo de protótipo já demanda um pouco mais de tempo para ser elaborado e está mais próximo do que foi idealizado para o projeto. Apesar de ser uma solução mais elaborada, o custo desse tipo de protótipo continua relativamente baixo.
-- Protótipos de Alta Fidelidade: Este tipo de protótipo oferece uma fidelidade mais próxima possível do resultado final do software. Neste tipo de prototipagem, pode ocorrer a implementação de algumas partes do sistema.
+### Tipos de Protótipos: 
+
+- __Protótipos de baixa Fidelidade:__ Este tipo de protótipo também é conhecido como rascunho, wireframe e sketche. Como o material utilizado para elaborar este protótipo é simples, consequentemente, o custo dessa solução é baixo.
+- __Protótipos de Média Fidelidade:__ Este tipo de protótipo já demanda um pouco mais de tempo para ser elaborado e está mais próximo do que foi idealizado para o projeto. Apesar de ser uma solução mais elaborada, o custo desse tipo de protótipo continua relativamente baixo.
+- __Protótipos de Alta Fidelidade:__ Este tipo de protótipo oferece uma fidelidade mais próxima possível do resultado final do software. Neste tipo de prototipagem, pode ocorrer a implementação de algumas partes do sistema.
 
 ### Modelo RAD (Rapid Application Development)
 É uma metodologia de desenvolvimento de software que prioriza um ciclo de trabalho curto, iterativo e incremental. Trata-se de um método que foi projetado para substituir as tradicionais técnicas de desenvolvimento, como o modelo cascata, que apresentavam processos mais lentos e pouco flexíveis. Afinal, o método não se prende a um desenvolvimento rígido e sequencial. Além disso, a metodologia ainda trabalha com a reutilização de componentes do software, o que ajuda a aperfeiçoar o processo de desenvolvimento, garantindo uma entrega mais rápida e uma redução no desperdício de tempo e dados.
