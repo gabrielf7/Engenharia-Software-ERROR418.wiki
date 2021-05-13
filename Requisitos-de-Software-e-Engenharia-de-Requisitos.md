@@ -19,22 +19,22 @@ Os requisitos externos são responsáveis por fatores externo relacionado ao sof
 ### Engenharia de Requisitos
 Responsável pela documentação de requisitos e englobar conjuntos de tarefas a serem documentadas, a Engenharia de Requisitos possibilita a criação e manutenção do software. Essa engenharia é dividida em 7 partes: 
 
-### Concepção: 
+#### Concepção: 
 São identificados as partes interessadas e seus diversos pontos de vista sobre o problema e influências. Então, é elaborado a visão geral do sistema a ser desenvolvido caracterizado por necessidades dos que interessam. 
 
-### Elicitação: 
+#### Elicitação: 
 Nessa atividade levam-se em conta as necessidades dos usuários e clientes, ou seja, tornar explícito e obter o máximo de informação para o conhecimento do objeto em questão. 
 
-### Elaboração: 
+#### Elaboração: 
 São detalhados em modelos conceituais os requisitos descritos em linguagem natural. O principal objetivo de eliminar ambiguidades, inconsistências, omissões e erros dos requisitos. 
 
-### Negociação: 
+#### Negociação: 
 O propósito dessa fase é verificar os conflitos entre os requisitos para negociar as soluções com as partes interessadas priorizando, combinando ou modificando os requisitos. 
 
-### Especificação: 
+#### Especificação: 
 desenvolve-se os requisitos de sistema que devem atender as condições de usuário. Na especificação passa da perspectiva do problema (requisitos de usuário) para a perspectiva da solução (requisitos de sistema). 
 
-### Validação: 
+#### Validação: 
 A cobertura do sistema é validada, ou seja, o atendimento de todos os requisitos de usuário pelo sistema proposto. E, é similar o aceite das partes interessadas sobre os requisitos desenvolvidos. 
 
 #### Gerenciamento: 
