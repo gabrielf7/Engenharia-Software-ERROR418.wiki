@@ -1,4 +1,5 @@
 ## Requisitos de Software
+`<img src="https://www.computersciencemaster.com.br/wp-content/uploads/2020/12/Requisitos-de-software-1200x675.png" width="400" height="300">`
 Requisitos de software são as ações que o software deve executar, possuindo características e condições próprias, de forma a automatizar uma tarefa de um processo de negócio, além de funções, objetivos, propriedades, restrições que o sistema deve possuir para satisfazer contratos, padrões ou especificações de acordo com os usuários.A classificação de requisitos é dividido em 2 tipos, são eles Requisitos Funcionais(RF) e Requisitos Não Funcionais(RNF).
 	
 #### Requisitos Funcionais
