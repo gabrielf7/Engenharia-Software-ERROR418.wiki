@@ -16,5 +16,5 @@ Os requisitos organizacionais são relacionados com os procedimentos organizacio
 ### Requisitos Externos:
 Os requisitos externos são responsáveis por fatores externo relacionado ao software, como por ex: legislação, políticas de proteção de dados e etc.
 
-## #Engenharia de Requisitos
+## Engenharia de Requisitos
 Responsável pela documentação de requisitos e englobar conjuntos de tarefas a serem documentadas, a Engenharia de Requisitos possibilita a criação e manutenção do software. Essa engenharia é dividida em 7 partes: concepção, elicitação, elaboração, negociação, especificação, validação e gerenciamento.
