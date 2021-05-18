@@ -6,11 +6,14 @@ Requisitos de software são as ações que o software deve executar, possuindo c
 	
 #### Requisitos Funcionais
 
-<img src="Engenharia-Software-Projeto01/assets/requisitosFuncionais.png" width="900" height="400">
+<img src="https://i1.wp.com/analisederequisitos.com.br/wp-content/uploads/2018/03/o-que-e-um-requisito-funcional-requisitos-de-software-exemplo.png?resize=696%2C655&ssl=1" width="900" height="400">
 
 Indicam as funcionalidades e informações que o software deve fornecer para o cliente, além de definir como se comportará em determinadas situações. Exemplos: "[RF003] O sistema deve emitir um relatório com o histórico de compras do cliente.", "[RF006] Caso o usuário realize a transação, mudar o status de "em andamento" para "concluído".". Nota-se que nesses exemplos podemos identificar um Requisito Funcional por meio das letras "RF", e logo em seguida, é passado uma função ou característica que deve ser implementada no sistema, como por exemplo, o requisito funcional 003, que emite um relatório com o histórico de compras do cliente.
 
 #### Requisitos Não Funcionais 
+
+<img src="https://i1.wp.com/analisederequisitos.com.br/wp-content/uploads/2018/03/o-que-sao-requisitos-nao-funcionais-requisitos-de-sofware.png?resize=696%2C634&ssl=1" width="900" height="400">
+
 É um pré-requisito essencial para o desenvolvimento de sistemas, nele descreve como as funcionalidades serão entregues ao usuário, ademais, é critérios que qualificam os Requisitos Funcionais. Os Requisitos Não Funcionais focam em como será feito, diferente dos Requisitos Funcionais, que focam no que vai ser feito. Os Requisitos Não Funcionais são divididos em 3 tipos. São eles: Requisitos de Produto Final, Requisitos Organizacional e Requisitos Externo.
 
 #### Requisitos de Produto Final
