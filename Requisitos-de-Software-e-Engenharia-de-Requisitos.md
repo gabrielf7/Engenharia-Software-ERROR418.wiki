@@ -5,6 +5,9 @@
 Requisitos de software são as ações que o software deve executar, possuindo características e condições próprias, de forma a automatizar uma tarefa de um processo de negócio, além de funções, objetivos, propriedades, restrições que o sistema deve possuir para satisfazer contratos, padrões ou especificações de acordo com os usuários.A classificação de requisitos é dividido em 2 tipos, são eles Requisitos Funcionais(RF) e Requisitos Não Funcionais(RNF).
 	
 #### Requisitos Funcionais
+
+<img src="Engenharia-Software-Projeto01/assets/requisitosFuncionais.png" width="900" height="400">
+
 Indicam as funcionalidades e informações que o software deve fornecer para o cliente, além de definir como se comportará em determinadas situações. Exemplos: "[RF003] O sistema deve emitir um relatório com o histórico de compras do cliente.", "[RF006] Caso o usuário realize a transação, mudar o status de "em andamento" para "concluído".". Nota-se que nesses exemplos podemos identificar um Requisito Funcional por meio das letras "RF", e logo em seguida, é passado uma função ou característica que deve ser implementada no sistema, como por exemplo, o requisito funcional 003, que emite um relatório com o histórico de compras do cliente.
 
 #### Requisitos Não Funcionais 
