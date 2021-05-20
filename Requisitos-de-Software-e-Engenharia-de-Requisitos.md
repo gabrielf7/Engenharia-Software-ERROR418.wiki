@@ -26,6 +26,9 @@ Indicam as funcionalidades e informações que o software deve fornecer para o c
   Os requisitos externos são responsáveis por fatores externo relacionado ao software, como por ex: legislação, políticas de proteção de dados e etc.
 
 ### Engenharia de Requisitos
+
+<img src="https://techenter.com.br/wp-content/uploads/2020/01/Engenharia-de-Requisitos.png" width="700" height="450">
+
 Responsável pela documentação de requisitos e englobar conjuntos de tarefas a serem documentadas, a Engenharia de Requisitos possibilita a criação e manutenção do software. Essa engenharia é dividida em 7 partes: 
 
 <img src="https://slideplayer.com.br/slide/5622605/2/images/3/O+Processo+da+Engenharia+de+Requisitos.jpg" width="900" height="450">
