@@ -28,7 +28,7 @@ Indicam as funcionalidades e informações que o software deve fornecer para o c
 ### Engenharia de Requisitos
 Responsável pela documentação de requisitos e englobar conjuntos de tarefas a serem documentadas, a Engenharia de Requisitos possibilita a criação e manutenção do software. Essa engenharia é dividida em 7 partes: 
 
-<img src="https://slideplayer.com.br/slide/5622605/2/images/3/O+Processo+da+Engenharia+de+Requisitos.jpg" width="700" height="500">
+<img src="https://slideplayer.com.br/slide/5622605/2/images/3/O+Processo+da+Engenharia+de+Requisitos.jpg" width="900" height="400">
 
 #### Concepção: 
 São identificados as partes interessadas e seus diversos pontos de vista sobre o problema e influências. Então, é elaborado a visão geral do sistema a ser desenvolvido caracterizado por necessidades dos que interessam. 
