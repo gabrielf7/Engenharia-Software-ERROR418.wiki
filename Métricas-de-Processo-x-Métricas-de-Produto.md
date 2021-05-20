@@ -1,8 +1,19 @@
-Métricas de Processo x Métricas de Produto
+# Métricas de Processo x Métricas de Produto
 
+## Métricas de Processo
+   O seu foco é entregar o software funcionando com frequência, na escala de semanas até meses, com preferências aos períodos mais curtos.
+
+ #### Exemplo :
+WIP, throughput, Lead e Cycle time, eficiência de fluxo, frequência de release,etc.
+
+#### Na trincheira:
+ Utilize o Throughput para estabelecer o Sprint Backlog e o Release Plan do seu produto. 
+
+
+## Métricas de Produto
    O foco das métricas de produto são as características do próprio software. Pelo fato de as características facilmente mensuráveis do software não terem uma relação clara e universal com os atributos de qualidade, a organização precisa analisar seu banco de dados para descobrir como atributos do produto de software se relacionam com as qualidades desejadas pela organização.
 
-Sommerville (2008) divide as métricas de produtos em duas classes:
+Sommerville  divide as métricas de produtos em duas classes:
 
 #### Métricas Dinâmica:
  são aquelas coletadas de um programa em execução. Ajudam a avaliar a eficiência e a confiabilidade de um programa. As métricas dinâmicas estão intimamente relacionadas com os atributos de qualidade de software.
