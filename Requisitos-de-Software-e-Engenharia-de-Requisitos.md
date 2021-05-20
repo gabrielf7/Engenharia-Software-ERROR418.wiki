@@ -27,7 +27,7 @@ Indicam as funcionalidades e informações que o software deve fornecer para o c
 
 ### Engenharia de Requisitos
 
-<img src="https://techenter.com.br/wp-content/uploads/2020/01/Engenharia-de-Requisitos.png" width="900" height="300">
+<img src="https://techenter.com.br/wp-content/uploads/2020/01/Engenharia-de-Requisitos.png" width="900" height="350">
 
 Responsável pela documentação de requisitos e englobar conjuntos de tarefas a serem documentadas, a Engenharia de Requisitos possibilita a criação e manutenção do software. Essa engenharia é dividida em 7 partes: 
 
