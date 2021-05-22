@@ -4,7 +4,7 @@
 
 ### Etapas e Processos de Desenvolvimento
 
-O software tornou-se uma peça fundamental no dia a dia das pessoas, possibilitando a elas o conforto de realizar uma atividade de modo mais fácil e ágil possível. Para isso, há criação de um software leva consigo a premissa de ser organizado e fácil de entender, principalmente, quando é documentado na análise de requisitos. Portanto, para que o software seja um produto de qualidade suas etapas de desenvolvimento precisam solucionar problemas gerais e específicos, que cada aplicação detém. Por isso surgiu os processos de desenvolvimento descrito logo a seguir:
+O software tornou-se uma peça fundamental no dia a dia das pessoas, onde possibilita a elas o conforto de realizar determinada atividade da maneira mais fácil e ágil possível. Certamente, com esse ideal há criação de um software leva consigo a premissa de ser organizado, principalmente, quando é documentado na sua análise de requisitos. Portanto, para que o software seja um produto de qualidade suas etapas de desenvolvimento precisam solucionar problemas gerais e específicos, que cada aplicação aborta no seu escopo. Com isso, surgiu os processos de desenvolvimento baseados nas etapas descritas a seguir:
 
 ![Diagrama - Etapas e processos de desenvolvimento](https://github.com/gabrielf7/Engenharia-Software-Projeto01/blob/main/assets/diagrama-engenharia-etapas-desenvolvimento.png)
 
