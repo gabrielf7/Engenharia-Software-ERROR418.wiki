@@ -1,0 +1,1 @@
+© 2021.1 Todos os direitos são reservados. Projeto01 é o projeto desenvolvido para disciplina de Engenharia de Software da Faculdade FACIMP.
