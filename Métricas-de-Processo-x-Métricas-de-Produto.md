@@ -1,4 +1,4 @@
-# Métricas de Processo x Métricas de Produto
+
 
 ## Métricas de Processo
    O seu foco é entregar o software funcionando com frequência, na escala de semanas até meses, com preferências aos períodos mais curtos.
