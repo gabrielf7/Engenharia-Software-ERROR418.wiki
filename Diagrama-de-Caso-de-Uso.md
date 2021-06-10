@@ -1,7 +1,7 @@
 Um diagrama de caso de uso é adequado para dá uma visão geral do relacionamento entre casos de uso, atores e sistemas.
 
 ## O que são atores?
--Responsáveis, direta ou indiretamente, pela interação com o sistema. Pode ser uma pessoa, dispositivo físico, mecanismo
+Responsáveis, direta ou indiretamente, pela interação com o sistema. Pode ser uma pessoa, dispositivo físico, mecanismo
 ou subsistema.
 
 ## Como identificar os atores? 
