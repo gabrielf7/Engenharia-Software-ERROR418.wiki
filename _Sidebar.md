@@ -10,5 +10,8 @@
   * [Diagrama de Caso de Uso](https://github.com/gabrielf7/Engenharia-Software-ERROR418/wiki/Diagrama-de-Caso-de-Uso)
   * [Diagrama de Classe](https://github.com/gabrielf7/Engenharia-Software-ERROR418/wiki/Diagrama-de-Classe)
   * [Diagrama de Objeto](https://github.com/gabrielf7/Engenharia-Software-ERROR418/wiki/Diagrama-de-Objeto)
+  * [Diagrama de Atividade](https://github.com/gabrielf7/Engenharia-Software-ERROR418/wiki/Diagrama-de-Atividade)
+  * [Diagrama de Estado](https://github.com/gabrielf7/Engenharia-Software-ERROR418/wiki/Diagrama-de-Estado)
+- Projeto Experimental
 
 
