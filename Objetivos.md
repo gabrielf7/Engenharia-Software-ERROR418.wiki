@@ -5,5 +5,6 @@ A aplicação tem o objetivo de fornecer o serviço bastante utilizado em restau
 
 * Fazer pedido através de um aplicativo.
 * Fazer a montagem do seu próprio prato.
-* Escolher pratos prontos no cardápio.
-* Finalizar pedido com entrega de delivery.
+* Escolher pratos prontos do cardápio.
+* Escolher consumir no próprio estabelecimento ou entrega de delivery. 
+* Finalizar pedido pelo aplicativo.
