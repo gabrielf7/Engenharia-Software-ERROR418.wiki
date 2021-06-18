@@ -19,7 +19,7 @@ O diagrama de classe acima, detalha todas as estruturas das classes que compõem
 * Exibi os pratos já pré-cadastrados no sistema.
 
 #### Classe Ingrediente
-* São os ingredientes cadastrados no sistema.
+* Permite gerenciar e cadastrar ingredientes no sistema.
 
 #### Classe Pagamento
 * Forma de pagamento disponível para o usuário e responsável pela emissão do recibo.
