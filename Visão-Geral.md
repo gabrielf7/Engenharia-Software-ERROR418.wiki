@@ -6,7 +6,7 @@
 
 O software tornou-se uma peça fundamental no dia a dia das pessoas, onde possibilita a elas o conforto de realizar determinada atividade da maneira mais fácil e ágil possível. Certamente, com esse ideal há criação de um software leva consigo a premissa de ser organizado, principalmente, quando é documentado na sua análise de requisitos. Portanto, para que o software seja um produto de qualidade seu desenvolvimento precisa solucionar problemas gerais e específicos, com isso surgiu os processos de desenvolvimento baseados nas etapas definidas a seguir:
 
-![Diagrama - Etapas e processos de desenvolvimento](https://github.com/gabrielf7/Engenharia-Software-Projeto01/blob/main/assets/diagrama-engenharia-etapas-desenvolvimento.png)
+![Diagrama - Etapas e processos de desenvolvimento](https://github.com/gabrielf7/Engenharia-Software-ERROR418/blob/main/assets/diagrama-para-etapas-desenvolvimento.png)
 
 #### Primeira etapa
 Análise e Projeto, nesta etapa a atividade principal é comunicar e compreender o que realmente o cliente quer definir nos recursos do sistema, identificando restrições ou possibilidades, para no fim destinar essa análise ao documento de requisitos. 
