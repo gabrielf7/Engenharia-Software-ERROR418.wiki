@@ -4,7 +4,7 @@
 
 ### Self Service - Diagrama de Atividade
 
-![](https://github.com/gabrielf7/Engenharia-Software-ERROR418/blob/main/assets/Diagrama%20de%20Atividade%20-%20PJT2.png)
+![](https://github.com/gabrielf7/Engenharia-Software-ERROR418/blob/main/assets/Diagrama%20de%20Atividade%20-%20PJT.png)
 
 Ao utilizar esse diagrama para representar as atividades da aplicação, podemos observar a semelhança com outras soluções encontradas no mercado. No entanto, fornecemos o melhor serviço de pronto atendimento para nossos clientes, enfatizando a liberdade de escolha do que fazer e onde consumir.
 
